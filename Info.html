@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Loja de Instrumentos</title>
+        <link rel="icon" type="image/png" href="Images/Violao.png">
+    </head>
+
+    <body style="background-color: burlywood;"> 
+        <h1>Vamos realizar o seu cadastro!</h1>
+
+        <h3>
+            Aqui vamos coletar dados para que a gente possa entrar em contato com você para enviar o instrumento que você desejar comprar!
+
+        </h3>
+
+        <form action="Info.txt" method="Post">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" required><br><br>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password">Senha:</label>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <label for="endereço">Endereço:</label>
+            <input type="text" id="endereço" name="endereço" required><br><br>
+
+            <label for="plano">Situação financeira</label><br>
+            <input type="radio" id="plano1" name="plano" value="estudante" required>
+            <label for="plano">Estudante</label><br>
+            <input type="radio" id="plano2" name="plano" value="idoso" required>
+            <label for="plano2">Idoso</label><br>
+            <input type="radio" id="plano3" name="plano" value="iniciantes" required>
+            <label for="plano3">Iniciante</label><br>
+            <input type="radio" id="plano4" name="plano" value="nenhum" required>
+            <label for="plano4">Nenhum</label><br><br>
+
+            <label for="instrumento">Instrumento desejado:</label><br>
+            <input type="checkbox" id="violao" name="instrumento" value="violao">
+            <label for="violao">Violão</label><br>
+            <input type="checkbox" id="piano" name="instrumento" value="piano">
+            <label for="piano">Piano</label><br>
+            <input type="checkbox" id="bateria" name="instrumento" value="bateria">
+            <label for="bateria">Bateria</label><br>
+            <input type="checkbox" id="flauta" name="instrumento" value="flauta">
+            <label for="flauta">Flauta</label><br>
+            <input type="checkbox" id="guitarra" name="instrumento" value="guitarra">
+            <label for="guitarra">Guitarra</label><br>
+            <input type="checkbox" id="teclado" name="instrumento" value="teclado">
+            <label for="teclado">Teclado</label><br>
+            <input type="checkbox" id="kazoo" name="instrumento" value="kazoo">
+            <label for="kazoo">Kazoo</label><br>
+            <input type="checkbox" id="gaita" name="instrumento" value="gaita">
+            <label for="gaita">Gaita</label><br><br>
+
+
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+
+        </form>
+        <br>
+        <a href="Index.html">Voltar para a página inicial!</a>
+
+
+
+
+    </body>
+
+</html>
